@@ -1,0 +1,9 @@
+/release/*
+!/release/.gitkeep
+/output/
+/log/
+/examples/
+/custom-operators/
+__pycache__/
+*.pyc
+*.log
